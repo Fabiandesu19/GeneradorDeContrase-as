@@ -1,7 +1,7 @@
 # Generador seguro de contraseñas
 
-- **Integrantes:** [nombres]
-- **Fecha:** [fecha de entrega]
+- **Estudiante:** Fabian Andres Paredes Zambrano
+- **Fecha:** 13/12/2026
 
 ## Objetivo
 Generar contraseñas según la longitud y los tipos de caracteres que elija el usuario.
